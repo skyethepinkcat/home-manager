@@ -240,14 +240,6 @@ in
                   condition = ''AND (filtaquilla@mesquilla.com#subjectRegex,matches,\"Message from .*\([+\d]+\)\")'';
                 }
                 {
-                  name = "To Systems";
-                  enabled = true;
-                  type = filterTypes "Manual" "InboxRule";
-                  action = "Move to folder";
-                  actionValue = "${folderName}/To Systems";
-                  condition = "OR (all addresses,contains,systems@cs.umbc.edu) OR (all addresses,contains,systems@cs.umbc.edu) OR (to,contains,root@)";
-                }
-                {
                   name = "Mailing list request";
                   enabled = true;
                   type = filterTypes "Manual" "InboxRule";
@@ -382,6 +374,14 @@ in
                     }
                   ]
                 )
+                {
+                  name = "To Systems";
+                  enabled = true;
+                  type = filterTypes "Manual" "InboxRule";
+                  action = "Move to folder";
+                  actionValue = "${folderName}/To Systems";
+                  condition = "OR (all addresses,contains,systems@cs.umbc.edu) OR (all addresses,contains,systems@cs.umbc.edu) OR (to,contains,root@)";
+                }
               ];
             };
           primary = host.hasTags "work";
@@ -400,7 +400,7 @@ in
               hostname = "directory.umbc.edu";
               baseDN = "ou=People,dc=umbc,dc=edu";
               settings = id: {
-                  "ldap_2.servers.ldap_${id}.maxHits" = 100;
+                "ldap_2.servers.ldap_${id}.maxHits" = 100;
               };
             };
           };

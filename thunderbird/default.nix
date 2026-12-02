@@ -1,7 +1,6 @@
 {
   host,
   pkgs,
-  inputs,
   lib,
   config,
   nur,

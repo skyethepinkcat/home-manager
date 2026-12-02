@@ -5,7 +5,7 @@
 {
   imports = [ inputs.treefmt-nix.flakeModule ];
   perSystem =
-    { pkgs, lib, ... }:
+    { pkgs, ... }:
     {
       treefmt = {
         flakeCheck = false;

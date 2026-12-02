@@ -6,7 +6,6 @@
   lib,
   host,
   nix-hosts,
-  self,
   ...
 }:
 let

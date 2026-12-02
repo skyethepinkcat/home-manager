@@ -7,7 +7,7 @@
   ...
 }:
 let
-  inherit (lib) mkForce mkIf;
+  inherit (lib) mkIf;
   inherit (pkgs) fetchFirefoxAddon;
 in
 {

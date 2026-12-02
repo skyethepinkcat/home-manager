@@ -17,7 +17,7 @@ in
   imports = [
     nixvim_module
   ]
-    # The simple nixvim module doesn't have AI options.
+  # The simple nixvim module doesn't have AI options.
   ++ lib.optionals (!host.hasTags "low power") [
     {
       programs.nixvim.ai = {

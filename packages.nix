@@ -99,10 +99,19 @@
         wireshark
       ]
     )
-    ++ lib.optionals (host.isLinux && !host.hasTags [ "work" "desktop" ]) (
-      with pkgs;
-      [
-        ckan
-      ]
-    );
+    ++
+      lib.optionals
+        (
+          host.isLinux
+          && !host.hasTags [
+            "work"
+            "desktop"
+          ]
+        )
+        (
+          with pkgs;
+          [
+            ckan
+          ]
+        );
 }

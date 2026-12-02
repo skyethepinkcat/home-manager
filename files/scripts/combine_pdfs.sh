@@ -7,8 +7,8 @@ echo "$PATH"
 mapfile -d '' pdfs < <(find "$DIR" -type f -iname '*.pdf' -print0 | grep -izZv 'US Bank' | grep -izZv 'peoplesoft' | sort -z)
 
 if [ "${#pdfs[@]}" -eq 0 ]; then
-  echo "No PDFs found in $DIR" >&2
-  exit 1
+	echo "No PDFs found in $DIR" >&2
+	exit 1
 fi
 
 qpdf --empty --pages "${pdfs[@]}" -- "$OUT"

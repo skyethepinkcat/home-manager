@@ -1,5 +1,5 @@
 if [ $# -eq 1 ] && [ -d "$1" ]; then
-  eza --icons auto "$@"
+	eza --icons auto "$@"
 else
-  bat "$@"
+	bat "$@"
 fi

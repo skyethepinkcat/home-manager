@@ -10,7 +10,7 @@ cd "$HOME/Downloads"
 
 # Build the exclusion list once
 mapfile -t recent < <(
-  fd . "--changed-after=$TIME_PERIOD" --prune | cut -f1 -d/ | sort -u
+	fd . "--changed-after=$TIME_PERIOD" --prune | cut -f1 -d/ | sort -u
 )
 
 ignore_file=$(mktemp)
@@ -20,14 +20,14 @@ printf '/%s\n' "${recent[@]}" >"$ignore_file"
 
 # Capture the list of stale entries once, reuse for tar + trash
 mapfile -t stale < <(
-  fd . "--changed-before=$TIME_PERIOD" --max-depth 1 --ignore-file "$ignore_file"
+	fd . "--changed-before=$TIME_PERIOD" --max-depth 1 --ignore-file "$ignore_file"
 )
 
 if [ "${#stale[@]}" -eq 0 ]; then
-  echo "Nothing to archive."
-  exit 0
+	echo "Nothing to archive."
+	exit 0
 fi
 
 tar -cf "$TAR_FILE" -- "${stale[@]}"
-xz "$TAR_FILE"         # only reached if tar succeeded (set -e)
+xz "$TAR_FILE"      # only reached if tar succeeded (set -e)
 trash "${stale[@]}" # only reached if xz succeeded

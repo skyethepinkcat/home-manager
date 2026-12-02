@@ -240,10 +240,9 @@ rec {
         // {
           "*.umbc.edu" = {
             user = "ii69854";
-            identityFile = "~/.ssh/umbc_id_rsa";
-            checkHostIP = false;
-            hostkeyAlgorithms = "+ssh-rsa";
-            pubkeyAcceptedKeyTypes = "+ssh-rsa";
+            IdentityFile = "~/.ssh/umbc_id_rsa";
+            CheckHostIP = false;
+            PubkeyAcceptedKeyTypes = "+ssh-rsa";
           };
         }
         // (lib.hm.dag.entriesAfter "tailscaleHosts" [ "*.umbc.edu" ] (
@@ -254,17 +253,18 @@ rec {
         ))
         // {
           "*" = lib.hm.dag.entryAfter [ "tailscaleHosts" "*.umbc.edu" ] {
-            sendEnv = [
+            SendEnv = [
               "COLORTERM"
               "CSEE_USER"
             ];
-            identityAgent =
+            HostKeyAlgorithms = "-*mldsa*"; # podman trips up on mldsa keys in the file, can be removed when coreos-next for when openssh updates to 10.6
+            IdentityAgent =
               if host.isDarwin then
                 "~/Library/Group\\ Containers/group.strongbox.mac.mcguill/agent.sock"
               else
                 "/run/user/1000/ssh-agent";
-            addKeysToAgent = "yes";
-            identityFile = "~/.ssh/id_ed25519";
+            AddKeysToAgent = "yes";
+            IdentityFile = "~/.ssh/id_ed25519";
           };
         };
     };

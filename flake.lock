@@ -593,11 +593,11 @@
         "treefmt-nix": "treefmt-nix_2"
       },
       "locked": {
-        "lastModified": 1796074688,
-        "narHash": "sha256-XZsYMycl2t/Cj8Y5N4p9bk9WXK1dUFecWdOofjFE954=",
+        "lastModified": 1796405991,
+        "narHash": "sha256-RS0kzjh78XrZ5ef+wOUx/9sDrp1xM8N9hkj0zy9QnVQ=",
         "owner": "skyethepinkcat",
         "repo": "nixvim",
-        "rev": "c450da8664c97914c29643baa3c4efa86b8ee5b6",
+        "rev": "eb961699c01ae73e0165277126ef673c0335a730",
         "type": "github"
       },
       "original": {

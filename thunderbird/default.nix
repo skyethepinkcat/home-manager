@@ -244,7 +244,7 @@ in
                   type = filterTypes "Manual" "InboxRule";
                   action = "Move to folder";
                   actionValue = "${folderName}/To Systems";
-                  condition = "AND (subject,contains,post from) AND (subject,contains,requres approval) AND (subject,contains,@cs.umbc.edu)";
+                  condition = "AND (subject,contains,post from) AND (subject,contains,requires approval) AND (subject,contains,@cs.umbc.edu)";
                 }
                 {
                   name = "Capstone";

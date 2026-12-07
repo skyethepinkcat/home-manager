@@ -24,7 +24,7 @@
     };
 
     nixvim-config = {
-      url = "github:skyethepinkcat/nixvim";
+      url = "github:skyethepinkcat/nixvim/release-26.11";
       inputs = {
         skyepkgs.follows = "skyepkgs";
         nixpkgs.follows = "nixpkgs";

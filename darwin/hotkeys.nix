@@ -28,9 +28,8 @@ lib.mkIf pkgs.stdenv.hostPlatform.isDarwin {
     "org.nixos.thunderbird".NSUserKeyEquivalents = {
       # Press F10 to open message filters.
       # See /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSEvent.h
-      # Actually  this isn't working because \ is not being escaped properly, I need to figure out
-      # why
-      # "Message Filters" = ''\Uf70d'';
+      # This needs to go through fromJSON because there's no unicode escape in nix.
+      "Message Filters" = builtins.fromJSON ''"\uf70d"'';
       "Account Settings" = "@$,";
     };
   };

@@ -24,7 +24,7 @@
     };
 
     nixvim-config = {
-      url = "github:skyethepinkcat/nixvim/release-26.11";
+      url = "github:skyethenixcat/skyevim/release-26.11";
       inputs = {
         skyepkgs.follows = "skyepkgs";
         nixpkgs.follows = "nixpkgs";
@@ -36,7 +36,7 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
     skyepkgs = {
-      url = "github:skyethepinkcat/skyepkgs";
+      url = "github:skyethenixcat/skyepkgs";
       inputs.nixpkgs.follows = "nixpkgs";
       inputs.flake-parts.follows = "flake-parts";
     };

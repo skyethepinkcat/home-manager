@@ -590,15 +590,15 @@
       "locked": {
         "lastModified": 1796655296,
         "narHash": "sha256-RYxfcd2FhNtXfvhEXfNi0P1o0Q5anMGTA+o5sc9fxVM=",
-        "owner": "skyethepinkcat",
-        "repo": "nixvim",
+        "owner": "skyethenixcat",
+        "repo": "skyevim",
         "rev": "d8298d2dc3426c9c34dfbab141a413a2b7851625",
         "type": "github"
       },
       "original": {
-        "owner": "skyethepinkcat",
+        "owner": "skyethenixcat",
         "ref": "release-26.11",
-        "repo": "nixvim",
+        "repo": "skyevim",
         "type": "github"
       }
     },
@@ -734,15 +734,15 @@
         "treefmt-nix": "treefmt-nix_2"
       },
       "locked": {
-        "lastModified": 1796660461,
-        "narHash": "sha256-QsGIARyJGfGd77HBFnPU6DrLg1bVIi34vPno+ME/brc=",
-        "owner": "skyethepinkcat",
+        "lastModified": 1796833122,
+        "narHash": "sha256-NDLID+9nz3/GgMNhfgERcx+WmhcnB/cRRNnSPdM5Ddc=",
+        "owner": "skyethenixcat",
         "repo": "skyepkgs",
-        "rev": "c8aa0102b728ef5e9853db53d8a9094a56248b8e",
+        "rev": "4bf32258b229543c2638bb7e1aeebc97f654ddca",
         "type": "github"
       },
       "original": {
-        "owner": "skyethepinkcat",
+        "owner": "skyethenixcat",
         "repo": "skyepkgs",
         "type": "github"
       }
@@ -855,11 +855,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795173499,
-        "narHash": "sha256-J8IYl3oEdctyvBgWr+/L01MY5Xm0TU4WXwZDccN5jjk=",
+        "lastModified": 1796276933,
+        "narHash": "sha256-E2C564piKu5af5zZVZh2xQjz/eH45Dj8o8xRGfzT5L0=",
         "owner": "numtide",
         "repo": "treefmt-nix",
-        "rev": "a0a97e31a897a3537eea5c49df4f8adaa83b3b37",
+        "rev": "6a8b297e5511e51b6da5b6c72de8ff85aba1dcaf",
         "type": "github"
       },
       "original": {

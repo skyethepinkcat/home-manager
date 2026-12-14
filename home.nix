@@ -200,6 +200,7 @@ rec {
   };
 
   programs = {
+    vscode.enable = host.hasTags ["desktop"];
     keepassxc = {
       enable = true;
     };

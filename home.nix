@@ -187,6 +187,7 @@ rec {
         g = "${grep} -i";
         cat = "smartcat";
         bat = "smartbat";
+        "catpdf" = "${lib.getExe pkgs.qpdf} --empty --pages";
         peek = "it2cat";
         mmv = "noglob mmv";
         ll = "${lib.getExe pkgs.eza} -l";

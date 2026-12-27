@@ -13,6 +13,7 @@
         nodejs
         mpv
         yt-dlp
+        aegisub
         gh-dash
         (kpcli.overrideAttrs (
           prev: final: {

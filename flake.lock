@@ -588,11 +588,11 @@
         "treefmt-nix": "treefmt-nix"
       },
       "locked": {
-        "lastModified": 1797660240,
-        "narHash": "sha256-eP4lmVyTdCFAibkHp56U7aJr9hnGH0Nvb1vG7W+8ygo=",
+        "lastModified": 1798265023,
+        "narHash": "sha256-jRgU2/P5nOoZEPBoFnQ+CFA35vxHz6seekORcNczEGQ=",
         "owner": "skyethenixcat",
         "repo": "skyevim",
-        "rev": "f6ab492e31da255a149bee2f89dab29e894bb145",
+        "rev": "88ed879f73184a1e828066ee4785a2b8572363ad",
         "type": "github"
       },
       "original": {
@@ -734,11 +734,11 @@
         "treefmt-nix": "treefmt-nix_2"
       },
       "locked": {
-        "lastModified": 1797954614,
-        "narHash": "sha256-uO4F3MQM18EA5YWrn1ZJM7P9oUR91XraS+MfGRR+9Y0=",
+        "lastModified": 1798389606,
+        "narHash": "sha256-e1E2YbTWkisdklmhH4rRhoWeirXLrwBx7Zp6f3Ym/nY=",
         "owner": "skyethenixcat",
         "repo": "skyepkgs",
-        "rev": "e9dd9470d9e3c9455062519ae3161c604164c7ab",
+        "rev": "fbc5f9563e258cc55880fe5db1699546c7b8b1f7",
         "type": "github"
       },
       "original": {
